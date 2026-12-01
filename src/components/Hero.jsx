@@ -125,10 +125,10 @@ export default function Hero({ dark }) {
           }}
         >
           Passionate Full-Stack Developer with{" "}
-          <span style={{ color: accent }}>2.5 years</span> of experience
-          building scalable web apps using{" "}
+          <span style={{ color: accent }}>2.9 years</span> of experience building
+          scalable web apps using{" "}
           <span style={{ color: accent }}>React.js, Redux, Spring Boot</span>{" "}
-          and Python — from pixel-perfect UIs to robust backend APIs.
+          and Java, Python — from pixel-perfect UIs to robust backend APIs.
         </p>
 
         <div style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
@@ -186,7 +186,7 @@ export default function Hero({ dark }) {
           style={{ marginTop: 80, display: "flex", flexWrap: "wrap", gap: 48 }}
         >
           {[
-            { label: "Years of Experience", value: "2.5+" },
+            { label: "Years of Experience", value: "2.9+" },
             { label: "Projects Delivered", value: "10+" },
             { label: "Technologies", value: "5+" },
             { label: "GitHub Repos", value: "10+" },

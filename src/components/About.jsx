@@ -161,7 +161,7 @@ export default function About({ dark }) {
               }}
             >
               I'm a <span style={{ color: accent }}>Full-Stack Developer</span>{" "}
-              with 2.5 years of experience at{" "}
+              with 2.9 years of experience at{" "}
               <span style={{ color: accent }}>Hytalentech</span>, building
               scalable web applications with{" "}
               <span style={{ color: accent }}>
